@@ -1,83 +1,64 @@
  <div align="center">
 
-# ISHAN WICKRAMA
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=12" width="100%" />
 
-### Software Engineer · Full-Stack Developer
+<table border="0">
+<tr>
+<td width="65%" valign="middle">
 
-Building meaningful digital products through engineering, creativity and continuous learning.
+<h1 align="left">Ishan Wickrama.</h1>
 
-[Portfolio](https://pubuduishan.com) · [LinkedIn](https://linkedin.com/in/pubuduishan) · [FlickBox Technologies](https://flickbox.lk) · [Email](mailto:pubuduishan2000@gmail.com)
+<h3 align="left">Software Engineer & Digital Builder</h3>
 
-![Profile Views](https://komarev.com/ghpvc/?username=pubuduishan&style=flat&color=64748b&label=PROFILE+VIEWS)
+<p align="left">
+I design and engineer digital products, from mobile experiences to full-stack platforms.
+</p>
+
+<p align="left">
+<a href="https://pubuduishan.com">Portfolio ↗</a> &nbsp;·&nbsp;
+<a href="https://linkedin.com/in/pubuduishan">LinkedIn ↗</a> &nbsp;·&nbsp;
+<a href="https://flickbox.lk">FlickBox ↗</a>
+</p>
+
+<p align="left">
+<sub>BASED IN SRI LANKA · BUILDING SINCE 2024</sub>
+</p>
+
+</td>
+<td width="35%" align="center" valign="middle">
+
+<img src="assets/github-profile.png" width="240" alt="Ishan - Software Engineer" />
+
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=21262D&height=1" width="100%" />
 
 </div>
 
----
-
-## 01 / Introduction
-
-I'm a **Software Engineer at LAUGFS Holdings Limited** and the founder of **FlickBox Technologies**.
-
-I enjoy transforming ideas into practical digital solutions, working across mobile applications, web platforms and backend systems.
-
-My engineering interests include software architecture, user experience, scalable applications and emerging technologies.
-
-- Currently working on mobile and full-stack software solutions.
-- Building independent products through FlickBox Technologies.
-- Exploring AI, machine learning and modern backend engineering.
-- Always learning, experimenting and building.
-
-<details>
-<summary><b>Professional background</b></summary>
-
-| Category | Details |
-|:--|:--|
-| Current role | Software Engineer |
-| Organization | LAUGFS Holdings Limited |
-| Entrepreneurship | Founder, FlickBox Technologies |
-| Education | B.ICT (Honours), University of Colombo |
-| Location | Sri Lanka |
-| Website | [pubuduishan.com](https://pubuduishan.com) |
-
-</details>
-
----
-
-## 02 / What I Do
-
-<table>
+<table border="0">
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-### Mobile Engineering
+<sub>01 — CURRENTLY</sub>
 
-Developing cross-platform mobile applications with a focus on usability, reliability and maintainability.
+### Software Engineer
 
-**Focus**
+**LAUGFS Holdings Limited**
 
-Flutter · Dart · Firebase · Offline-first apps
-
-</td>
-<td width="33%" valign="top">
-
-### Web Engineering
-
-Building modern web applications and digital platforms with scalable frontend architectures.
-
-**Focus**
-
-React · Vue.js · TypeScript · JavaScript
+Mobile applications · Web platforms · Enterprise solutions
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-### Backend Engineering
+<sub>02 — BUILDING</sub>
 
-Designing REST APIs, database structures and backend services that power digital products.
+### FlickBox Technologies
 
-**Focus**
+**Founder & Lead Software Engineer**
 
-Laravel · NestJS · Node.js · SQL
+Independent software products and digital solutions.
 
 </td>
 </tr>
@@ -85,111 +66,188 @@ Laravel · NestJS · Node.js · SQL
 
 ---
 
-## 03 / Technology
+<sub>03 — ABOUT</sub>
 
-**Frontend & Mobile**
+## Beyond the code.
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white)
-![Vue](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+I'm a software engineer with a background in Information and Communication Technology from the University of Colombo.
 
-**Backend & Languages**
+My work involves engineering mobile applications, developing web platforms, designing backend services and solving practical problems through technology.
 
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+I enjoy working across the entire product lifecycle — understanding an idea, translating it into a technical solution and bringing it to life.
 
-**Databases & Cloud**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Microsoft SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-
-**Tools & Workflow**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
+Outside my professional role, I explore new technologies and build independent products through FlickBox Technologies.
 
 ---
 
-## 04 / Selected Repositories
+<sub>04 — CAPABILITIES</sub>
 
-<!--RECENT_REPOS:START-->
+## What I work on.
 
-| Project | Description | Language |
-|:--|:--|:--:|
-| [Task App](https://github.com/pubuduishan/task-app) | Full-stack task management ecosystem with NestJS and React. | TypeScript |
-| [WellMind Dashboard](https://github.com/pubuduishan/wellmind_dashboard) | AI-powered stress detection research project. | Python |
-| [WellMind Recommendation Engine](https://github.com/pubuduishan/wellmind_recommendation_engine) | Rule-based recommendation engine for WellMind. | Python |
-| [Go Examples](https://github.com/pubuduishan/hello_golang) | Hands-on exploration of the Go programming language. | Go |
+<table>
+<tr>
+<td width="33%" valign="top">
 
-<!--RECENT_REPOS:END-->
+<h3>01 / Mobile</h3>
 
-<div align="right">
+Building cross-platform applications with Flutter, Dart and Firebase.
 
-[Explore all repositories →](https://github.com/pubuduishan?tab=repositories)
+</td>
+<td width="33%" valign="top">
 
-</div>
+<h3>02 / Frontend</h3>
+
+Developing responsive web interfaces using React, Vue.js and TypeScript.
+
+</td>
+<td width="33%" valign="top">
+
+<h3>03 / Backend</h3>
+
+Engineering REST APIs, database architectures and backend systems using Laravel and NestJS.
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 05 / GitHub Overview
+<sub>05 — TOOLKIT</sub>
 
-<div align="center">
+## Technologies & tools.
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=pubuduishan&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&include_all_commits=true" />
+**Languages & frameworks**
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pubuduishan&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=8" />
+<p>
+<img src="https://skillicons.dev/icons?i=dart,flutter,react,vue,angular,ts,js,html,css,tailwind" />
+</p>
+
+**Backend & databases**
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,laravel,php,python,go,postgres,mysql,sqlite,firebase" />
+</p>
+
+**Infrastructure & design**
+
+<p>
+<img src="https://skillicons.dev/icons?i=azure,git,github,docker,figma,postman,vite" />
+</p>
+
+---
+
+<sub>06 — SELECTED WORK</sub>
+
+## Things I've built.
+
+A selection of engineering projects, experiments and independent work.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>WellMind</h3>
+
+AI-powered workplace stress detection research project combining facial expression analysis and keystroke dynamics.
+
+<sub>PYTHON · MACHINE LEARNING · COMPUTER VISION</sub>
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=pubuduishan&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" />
+<a href="https://github.com/pubuduishan/wellmind_dashboard">Explore project ↗</a>
 
-</div>
+</td>
+<td width="50%" valign="top">
 
----
+<h3>NestTask</h3>
 
-## 06 / Contribution Activity
+A full-stack task management ecosystem with a NestJS backend, JWT authentication and React frontend.
 
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pubuduishan&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&hide_border=true" />
-
-<img width="100%" src="https://raw.githubusercontent.com/pubuduishan/pubuduishan/output/github-snake-dark.svg" />
-
-</div>
-
----
-
-## 07 / Let's Connect
-
-I'm always interested in exchanging ideas, exploring technology and collaborating on meaningful projects.
-
-<div align="center">
-
-[![Website](https://img.shields.io/badge/WEBSITE-0D1117?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pubuduishan.com)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/pubuduishan)
-[![GitHub](https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pubuduishan)
-[![Email](https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:pubuduishan2000@gmail.com)
+<sub>NESTJS · REACT · POSTGRESQL · TYPESCRIPT</sub>
 
 <br/>
 
-**Building · Learning · Creating**
+<a href="https://github.com/pubuduishan/task-app">Explore project ↗</a>
 
-<sub>© Pubudu Ishan Wickrama Arachchi · Sri Lanka</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>FlickBox Technologies</h3>
+
+An independent technology venture focused on software engineering and digital product development.
+
+<sub>SOFTWARE · WEB · MOBILE</sub>
+
+<br/>
+
+<a href="https://flickbox.lk">Visit website ↗</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>Personal Portfolio</h3>
+
+My digital space for showcasing engineering work, projects, ideas and experiments.
+
+<sub>REACT · VITE · AI INTEGRATION</sub>
+
+<br/>
+
+<a href="https://pubuduishan.com">Visit portfolio ↗</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+<sub>07 — GITHUB INSIGHTS</sub>
+
+## Activity, in numbers.
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pubuduishan&bg_color=0D1117&color=8B949E&line=58A6FF&point=FFFFFF&area=true&hide_border=true" />
+
+<table border="0">
+<tr>
+<td width="50%" align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=pubuduishan&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF" width="100%" />
+
+</td>
+<td width="50%" align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pubuduishan&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" width="100%" />
+
+</td>
+</tr>
+</table>
+
+<img src="https://streak-stats.demolab.com?user=pubuduishan&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" width="70%" />
+
+</div>
+
+---
+
+<sub>08 — CONNECT</sub>
+
+## Let's build something meaningful.
+
+Interested in technology, engineering, creative ideas and meaningful collaborations.
+
+<div align="center">
+
+<a href="https://pubuduishan.com"><img src="https://img.shields.io/badge/PORTFOLIO-161B22?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://linkedin.com/in/pubuduishan"><img src="https://img.shields.io/badge/LINKEDIN-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" /></a>
+<a href="mailto:pubuduishan2000@gmail.com"><img src="https://img.shields.io/badge/EMAIL-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
+
+<br/><br/>
+
+<sub>DESIGNED WITH CURIOSITY. BUILT WITH PURPOSE.</sub>
+
+**© 2026 Ishan Wickrama Arachchi**
 
 </div>
