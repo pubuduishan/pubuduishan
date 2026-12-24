@@ -22,18 +22,19 @@ jobs:
         with:
           node-version: 20
 
-      - name: Refresh recent repositories
+      - name: Refresh Medium articles and recent repositories
         run: node scripts/update-readme.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MEDIUM_USER: pubuduishan
 
       - name: Commit changes
         run: |
-          if [ -n "$(git status --porcelain README.md)" ]; then
+          if [ -n "$(git status --porcelain README.md assets/)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add README.md
-            git commit -m "chore: update recent repositories"
+            git add README.md assets/telemetry-dashboard.svg assets/medium-*.svg assets/repo-*.svg
+            git commit -m "chore: sync telemetry dashboard, Medium cards, and repo cards"
             git push
           else
             echo "No changes to commit."

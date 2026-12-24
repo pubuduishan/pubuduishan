@@ -1,0 +1,256 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" width="1000" height="470" role="img" aria-label="Spatial Bento Cockpit: Builder Philosophy, FlickBox Technologies Venture, Mobile Engine, Full-Stack Core, Product and UI/UX Craft">
+  <defs>
+    <linearGradient id="bento-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05070E"/>
+      <stop offset="100%" stop-color="#090E1B"/>
+    </linearGradient>
+
+    <linearGradient id="card-glass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0E1629" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#070B14" stop-opacity="0.98"/>
+    </linearGradient>
+
+    <linearGradient id="card-emerald" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#092120"/>
+      <stop offset="100%" stop-color="#060D14"/>
+    </linearGradient>
+
+    <linearGradient id="rim-bento" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.4"/>
+      <stop offset="50%" stop-color="#1E293B" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <linearGradient id="accent-headline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="65%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#00F0FF"/>
+    </linearGradient>
+
+    <linearGradient id="mint-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="100%" stop-color="#00FFA3"/>
+    </linearGradient>
+
+    <filter id="glow-sm" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <!-- Motion paths for Card 4 (Full-Stack live packet) & Card 5 (UX cursor) -->
+    <path id="pkt-fwd" d="M 52,58 L 194,58"/>
+    <path id="pkt-rev" d="M 194,74 L 52,74"/>
+    <path id="ux-cursor-path" d="M 30,28 L 122,22 L 156,64 L 74,72 Z"/>
+
+    <clipPath id="phone-screen-clip">
+      <rect x="26" y="24" width="60" height="92" rx="6"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .display { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, Menlo, monospace; }
+
+    .pulse-led { animation: ledP 2.2s ease-in-out infinite; }
+    .phone-scroll { animation: scrollUI 4.5s ease-in-out infinite; }
+    .prism-float { animation: pFloat 4s ease-in-out infinite; }
+    .sonar-ring { animation: sExpand 3s cubic-bezier(0, 0, 0.2, 1) infinite; }
+
+    @keyframes ledP { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+    @keyframes scrollUI {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-20px); }
+    }
+    @keyframes pFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    @keyframes sExpand {
+      0% { r: 12; opacity: 0.7; }
+      100% { r: 38; opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse-led, .phone-scroll, .prism-float, .sonar-ring { animation: none !important; }
+    }
+  </style>
+
+  <!-- Outer Spatial Container -->
+  <rect x="1.5" y="1.5" width="997" height="467" rx="22" fill="url(#bento-bg)" stroke="url(#rim-bento)" stroke-width="1.3"/>
+
+  <!-- Minimal Floating Section Header inside OS Canvas -->
+  <circle class="pulse-led" cx="28" cy="28" r="3.5" fill="#00F0FF" filter="url(#glow-sm)"/>
+  <text x="42" y="32" class="mono" font-size="11" font-weight="700" fill="#94A3B8" letter-spacing="1.8">SYS.01 <tspan fill="#334155">//</tspan> <tspan fill="#F8FAFC">SPATIAL WORKSPACE</tspan></text>
+  <text x="974" y="32" text-anchor="end" class="mono" font-size="10.5" fill="#475569">5 ACTIVE MODULES · LIVE</text>
+
+  <!-- ================= ROW 1: CARD A (BUILDER MANIFESTO) + CARD B (FLICKBOX VENTURE) ================= -->
+
+  <!-- CARD A: Wide Editorial Manifesto (x=22, y=50, w=594, h=192) -->
+  <g transform="translate(22, 50)">
+    <rect x="0" y="0" width="594" height="192" rx="16" fill="url(#card-glass)" stroke="#1E3050" stroke-width="1.1"/>
+    <rect x="32" y="0" width="200" height="2" rx="1" fill="url(#mint-bar)"/>
+
+    <text x="26" y="32" class="mono" font-size="10" font-weight="700" fill="#00F0FF" letter-spacing="1.6">01 // OPERATOR CORE</text>
+    <rect x="496" y="18" width="76" height="20" rx="10" fill="#0A1D2E" stroke="#00F0FF" stroke-opacity="0.35"/>
+    <text x="534" y="31.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#7DD3FC">BUILDER</text>
+
+    <!-- Ultra-Minimal High-Impact Editorial Statement -->
+    <text x="26" y="72" class="display" font-size="24" font-weight="800" fill="url(#accent-headline)" letter-spacing="-0.4">Turning real problems into</text>
+    <text x="26" y="102" class="display" font-size="24" font-weight="800" fill="#F8FAFC" letter-spacing="-0.4">products people love to feel.</text>
+
+    <!-- Concise 2-line Subcopy (minimal text!) -->
+    <text x="26" y="134" class="display" font-size="13" fill="#94A3B8">Engineering mobile apps &amp; full-stack platforms where clean architecture meets</text>
+    <text x="26" y="153" class="display" font-size="13" fill="#94A3B8">UI/UX craft. Driven by curiosity, resilience, and showing up every single day.</text>
+
+    <!-- Micro Telemetry Pills -->
+    <g transform="translate(26, 166)" class="mono" font-size="9.5" font-weight="600">
+      <text x="0" y="11" fill="#00F0FF">● ARCHITECTURE</text>
+      <text x="116" y="11" fill="#C084FC">● UI / UX CRAFT</text>
+      <text x="234" y="11" fill="#00FFA3">● CONTINUOUS LEARNING</text>
+      <text x="404" y="11" fill="#F59E0B">● MENTORING</text>
+    </g>
+  </g>
+
+  <!-- CARD B: Venture Node FlickBox (x=632, y=50, w=346, h=192) -->
+  <g transform="translate(632, 50)">
+    <rect x="0" y="0" width="346" height="192" rx="16" fill="url(#card-emerald)" stroke="#144940" stroke-width="1.1"/>
+    <rect x="32" y="0" width="160" height="2" rx="1" fill="#00FFA3"/>
+
+    <text x="24" y="32" class="mono" font-size="10" font-weight="700" fill="#00FFA3" letter-spacing="1.6">02 // VENTURE NODE</text>
+    <circle class="pulse-led" cx="318" cy="28" r="3.5" fill="#00FFA3" filter="url(#glow-sm)"/>
+
+    <!-- Animated 3D Venture Beacon on Right -->
+    <g transform="translate(274, 108)">
+      <circle class="sonar-ring" cx="0" cy="0" r="14" fill="none" stroke="#00FFA3" stroke-width="1.2"/>
+      <g class="prism-float">
+        <polygon points="0,-28 24,-14 0,0 -24,-14" fill="#00FFA3" fill-opacity="0.5" stroke="#6EE7B7" stroke-width="1.2"/>
+        <polygon points="-24,-14 0,0 0,28 -24,14" fill="#059669" fill-opacity="0.55" stroke="#34D399" stroke-width="1"/>
+        <polygon points="0,0 24,-14 24,14 0,28" fill="#00F0FF" fill-opacity="0.35" stroke="#7DD3FC" stroke-width="1"/>
+      </g>
+    </g>
+
+    <text x="24" y="74" class="display" font-size="21" font-weight="800" fill="#F8FAFC">FlickBox</text>
+    <text x="24" y="96" class="display" font-size="14" font-weight="600" fill="#6EE7B7">Technologies</text>
+    <text x="24" y="126" class="display" font-size="12" fill="#94A3B8">Founder · Scalable digital</text>
+    <text x="24" y="143" class="display" font-size="12" fill="#94A3B8">solutions beyond the 9-to-5.</text>
+
+    <rect x="24" y="158" width="146" height="20" rx="6" fill="#07191A" stroke="#145247"/>
+    <text x="97" y="171.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#00FFA3">FLICKBOX.LK ↗</text>
+  </g>
+
+  <!-- ================= ROW 2: 3 INTERACTIVE VISUAL ENGINE CARDS (y=258, h=190) ================= -->
+
+  <!-- CARD C: Mobile Engine with Animated Mini Device UI (x=22, y=258, w=308, h=190) -->
+  <g transform="translate(22, 258)">
+    <rect x="0" y="0" width="308" height="190" rx="16" fill="url(#card-glass)" stroke="#1B3456" stroke-width="1.1"/>
+    <text x="22" y="28" class="mono" font-size="10" font-weight="700" fill="#00F0FF" letter-spacing="1.4">03 // MOBILE ENGINE</text>
+
+    <!-- Animated Smartphone UI Mockup on Left -->
+    <g transform="translate(0, 22)">
+      <rect x="22" y="18" width="68" height="106" rx="12" fill="#050912" stroke="#00F0FF" stroke-width="1.3" stroke-opacity="0.7"/>
+      <rect x="44" y="23" width="24" height="3.5" rx="1.75" fill="#1E293B"/>
+      <!-- Animated Scrolling App Cards Inside Screen -->
+      <g clip-path="url(#phone-screen-clip)">
+        <g class="phone-scroll">
+          <rect x="30" y="34" width="52" height="22" rx="5" fill="#0E2842" stroke="#00F0FF" stroke-opacity="0.5"/>
+          <circle cx="39" cy="45" r="4" fill="#00F0FF"/>
+          <rect x="48" y="41" width="26" height="3" rx="1.5" fill="#E0F2FE"/>
+          <rect x="48" y="47" width="18" height="2.5" rx="1.2" fill="#64748B"/>
+
+          <rect x="30" y="62" width="52" height="22" rx="5" fill="#131632" stroke="#C084FC" stroke-opacity="0.45"/>
+          <circle cx="39" cy="73" r="4" fill="#C084FC"/>
+          <rect x="48" y="69" width="24" height="3" rx="1.5" fill="#E9D5FF"/>
+          <rect x="48" y="75" width="20" height="2.5" rx="1.2" fill="#64748B"/>
+
+          <rect x="30" y="90" width="52" height="22" rx="5" fill="#092622" stroke="#00FFA3" stroke-opacity="0.45"/>
+          <circle cx="39" cy="101" r="4" fill="#00FFA3"/>
+          <rect x="48" y="97" width="26" height="3" rx="1.5" fill="#D1FAE5"/>
+          <rect x="48" y="103" width="16" height="2.5" rx="1.2" fill="#64748B"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- Copy Right of Phone -->
+    <text x="110" y="72" class="display" font-size="18" font-weight="800" fill="#F8FAFC">Mobile Apps</text>
+    <text x="110" y="96" class="display" font-size="12" fill="#94A3B8">Fluid Flutter interfaces</text>
+    <text x="110" y="113" class="display" font-size="12" fill="#94A3B8">engineered for feel.</text>
+
+    <rect x="110" y="132" width="176" height="24" rx="7" fill="#08182A" stroke="#1E3A5F"/>
+    <text x="198" y="147.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#7DD3FC">FLUTTER · DART · KOTLIN</text>
+  </g>
+
+  <!-- CARD D: Full-Stack Core with Live Packet Exchange (x=346, y=258, w=308, h=190) -->
+  <g transform="translate(346, 258)">
+    <rect x="0" y="0" width="308" height="190" rx="16" fill="url(#card-glass)" stroke="#2A2250" stroke-width="1.1"/>
+    <text x="22" y="28" class="mono" font-size="10" font-weight="700" fill="#C084FC" letter-spacing="1.4">04 // FULL-STACK CORE</text>
+
+    <!-- Live Client <-> API Data Flow Visualizer -->
+    <g transform="translate(26, 26)">
+      <!-- Client Node -->
+      <rect x="0" y="34" width="52" height="54" rx="10" fill="#0B1328" stroke="#00F0FF" stroke-opacity="0.65"/>
+      <text x="26" y="57" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#00F0FF">WEB</text>
+      <text x="26" y="72" text-anchor="middle" class="mono" font-size="8" fill="#64748B">UI</text>
+
+      <!-- Signal Lanes -->
+      <line x1="52" y1="58" x2="194" y2="58" stroke="#1E293B" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <line x1="52" y1="74" x2="194" y2="74" stroke="#1E293B" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+      <!-- Forward Photon (Cyan) -->
+      <circle r="3.8" fill="#00F0FF" filter="url(#glow-sm)">
+        <animateMotion dur="2.1s" repeatCount="indefinite">
+          <mpath href="#pkt-fwd"/>
+        </animateMotion>
+      </circle>
+      <!-- Return Photon (Violet) -->
+      <circle r="3.8" fill="#C084FC" filter="url(#glow-sm)">
+        <animateMotion dur="2.1s" begin="-1.05s" repeatCount="indefinite">
+          <mpath href="#pkt-rev"/>
+        </animateMotion>
+      </circle>
+
+      <!-- Center API Gateway Badge -->
+      <rect x="103" y="48" width="40" height="34" rx="8" fill="#151030" stroke="#C084FC" stroke-opacity="0.7"/>
+      <text x="123" y="68" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#E9D5FF">API</text>
+
+      <!-- Server/DB Node -->
+      <rect x="194" y="34" width="58" height="54" rx="10" fill="#081D1E" stroke="#00FFA3" stroke-opacity="0.65"/>
+      <text x="223" y="57" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#00FFA3">CORE</text>
+      <text x="223" y="72" text-anchor="middle" class="mono" font-size="8" fill="#64748B">DATA</text>
+    </g>
+
+    <text x="22" y="138" class="display" font-size="16" font-weight="800" fill="#F8FAFC">Web Platforms</text>
+    <text x="22" y="156" class="mono" font-size="9.5" font-weight="600" fill="#C084FC">REACT · NEXT · VUE → LARAVEL · NESTJS</text>
+    <text x="22" y="174" class="display" font-size="11.5" fill="#94A3B8">End-to-end scalable systems &amp; APIs.</text>
+  </g>
+
+  <!-- CARD E: Product & UX Craft with Animated Design Cursor (x=670, y=258, w=308, h=190) -->
+  <g transform="translate(670, 258)">
+    <rect x="0" y="0" width="308" height="190" rx="16" fill="url(#card-glass)" stroke="#183D3B" stroke-width="1.1"/>
+    <text x="22" y="28" class="mono" font-size="10" font-weight="700" fill="#00FFA3" letter-spacing="1.4">05 // PRODUCT &amp; UX</text>
+
+    <!-- Mini Interactive-Style Canvas Frame with Gliding Vector Cursor -->
+    <g transform="translate(22, 42)">
+      <rect x="0" y="0" width="264" height="72" rx="10" fill="#060B15" stroke="#1B2A44" stroke-width="1"/>
+      <!-- Wireframe Nodes inside Canvas -->
+      <rect x="18" y="16" width="84" height="40" rx="6" fill="#0C172B" stroke="#00F0FF" stroke-width="1" stroke-dasharray="3 3"/>
+      <rect x="26" y="26" width="44" height="5" rx="2.5" fill="#00F0FF" fill-opacity="0.7"/>
+      <rect x="26" y="36" width="60" height="4" rx="2" fill="#334155"/>
+
+      <rect x="122" y="16" width="124" height="40" rx="6" fill="#0D1924" stroke="#00FFA3" stroke-opacity="0.45"/>
+      <circle cx="140" cy="36" r="9" fill="#0A2E2B" stroke="#00FFA3" stroke-width="1.2"/>
+      <rect x="158" y="29" width="70" height="5" rx="2.5" fill="#E2E8F0" fill-opacity="0.8"/>
+      <rect x="158" y="39" width="48" height="4" rx="2" fill="#475569"/>
+
+      <!-- Animated Vector Pointer Gliding Across Canvas -->
+      <g filter="url(#glow-sm)">
+        <polygon points="0,0 0,13 3.8,9.8 6.8,15 9.2,13.6 6.2,8.4 11,8.4" fill="#00FFA3" stroke="#04060C" stroke-width="0.8"/>
+        <animateMotion dur="5.2s" repeatCount="indefinite">
+          <mpath href="#ux-cursor-path"/>
+        </animateMotion>
+      </g>
+    </g>
+
+    <text x="22" y="138" class="display" font-size="16" font-weight="800" fill="#F8FAFC">Product Thinking</text>
+    <text x="22" y="156" class="mono" font-size="9.5" font-weight="600" fill="#00FFA3">FIGMA · DESIGN SYSTEMS · UX</text>
+    <text x="22" y="174" class="display" font-size="11.5" fill="#94A3B8">From first wireframe to shipped product.</text>
+  </g>
+</svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 186" width="1000" height="186" role="img" aria-label="FlickBox Neural Comms Console — Let's build something extraordinary. Open to select projects, collaborations, and mentoring.">
+  <defs>
+    <linearGradient id="cm-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#04060C"/>
+      <stop offset="50%" stop-color="#0A1021"/>
+      <stop offset="100%" stop-color="#05070E"/>
+    </linearGradient>
+
+    <linearGradient id="cm-rim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#C084FC" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#00FFA3" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <linearGradient id="cm-title" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="50%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+
+    <linearGradient id="cm-wave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#00F0FF" stop-opacity="0.85"/>
+      <stop offset="70%" stop-color="#C084FC" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#00FFA3" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="cm-glow" cx="50%" cy="48%" r="44%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.11"/>
+      <stop offset="55%" stop-color="#A855F7" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <clipPath id="cm-clip"><rect x="1.5" y="1.5" width="997" height="183" rx="22"/></clipPath>
+  </defs>
+
+  <style>
+    .display { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, Menlo, monospace; }
+
+    .sonar-1 { animation: sOut 3.6s cubic-bezier(0, 0, 0.2, 1) 0.0s infinite; }
+    .sonar-2 { animation: sOut 3.6s cubic-bezier(0, 0, 0.2, 1) 1.8s infinite; }
+    .w-flow { stroke-dasharray: 240 220; animation: wShift 4.8s linear infinite; }
+
+    @keyframes sOut {
+      0% { r: 22; opacity: 0.48; }
+      100% { r: 150; opacity: 0; }
+    }
+    @keyframes wShift { from { stroke-dashoffset: 460; } to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .sonar-1, .sonar-2, .w-flow { animation: none !important; }
+    }
+  </style>
+
+  <g clip-path="url(#cm-clip)">
+    <rect x="0" y="0" width="1000" height="186" fill="url(#cm-bg)"/>
+    <rect x="0" y="0" width="1000" height="186" fill="url(#cm-glow)"/>
+
+    <!-- Expanding Concentric Sonar Ripples -->
+    <circle class="sonar-1" cx="500" cy="86" r="24" fill="none" stroke="#00F0FF" stroke-width="1"/>
+    <circle class="sonar-2" cx="500" cy="86" r="24" fill="none" stroke="#C084FC" stroke-width="1"/>
+
+    <!-- Horizon Wave cleanly beneath all text -->
+    <path d="M 0 164 Q 125 152 250 164 T 500 164 T 750 164 T 1000 164" fill="none" stroke="#18233A" stroke-width="1.4"/>
+    <path class="w-flow" d="M 0 164 Q 125 152 250 164 T 500 164 T 750 164 T 1000 164" fill="none" stroke="url(#cm-wave)" stroke-width="2.2"/>
+  </g>
+
+  <rect x="1.5" y="1.5" width="997" height="183" rx="22" fill="none" stroke="url(#cm-rim)" stroke-width="1.3"/>
+
+  <!-- Top Live Pill -->
+  <rect x="386" y="20" width="228" height="24" rx="12" fill="#071D1E" stroke="#00FFA3" stroke-opacity="0.45"/>
+  <circle cx="403" cy="32" r="3.5" fill="#00FFA3"/>
+  <text x="415" y="35.5" class="mono" font-size="10" font-weight="700" fill="#6EE7B7" letter-spacing="1.2">SYS.06 // SIGNAL OPEN</text>
+
+  <!-- Minimal High-Fashion Headline -->
+  <text x="500" y="84" text-anchor="middle" class="display" font-size="28" font-weight="800" fill="url(#cm-title)" letter-spacing="-0.6">Let's build something extraordinary.</text>
+  <text x="500" y="110" text-anchor="middle" class="display" font-size="13.5" fill="#94A3B8">Open to select products, architecture collaborations, and engineering mentoring.</text>
+
+  <!-- Bottom Coordinate Bar -->
+  <text x="32" y="146" class="mono" font-size="10" fill="#64748B">FLICKBOX.OS // PUBUDU ISHAN</text>
+  <text x="500" y="146" text-anchor="middle" class="mono" font-size="10" fill="#475569">COLOMBO · SRI LANKA · 6.9271°N 79.8612°E</text>
+  <text x="968" y="146" text-anchor="end" class="mono" font-size="10" fill="#00F0FF">STATUS 200 OK</text>
+</svg>

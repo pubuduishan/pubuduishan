@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 176" width="490" height="176" role="img" aria-label="task-app: A simple Task Management ecosystem built with a focus on Security, Scalability, and Developer Experience. This project features a robust NestJS backend with JWT-protected REST APIs and a modern, high-performance React frontend.">
+  <defs>
+    <linearGradient id="rc1-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060A13"/>
+      <stop offset="100%" stop-color="#0B1222"/>
+    </linearGradient>
+    <linearGradient id="rc1-top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#60A5FA" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .display { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, Menlo, monospace; }
+    .pulse { animation: rPulse 2.6s ease-in-out infinite; }
+    @keyframes rPulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .pulse { animation: none !important; } }
+  </style>
+
+  <rect x="1.5" y="1.5" width="487" height="173" rx="16" fill="url(#rc1-bg)" stroke="#243B6B" stroke-width="1.25"/>
+  <rect x="75" y="1" width="340" height="2" rx="1" fill="url(#rc1-top)"/>
+
+  <rect x="20" y="19" width="24" height="24" rx="7" fill="#101E3A" stroke="#60A5FA" stroke-opacity="0.45"/>
+  <circle cx="29" cy="27" r="2" fill="none" stroke="#60A5FA" stroke-width="1.4"/>
+  <circle cx="29" cy="35" r="2" fill="none" stroke="#60A5FA" stroke-width="1.4"/>
+  <circle cx="36" cy="30" r="2" fill="none" stroke="#BFDBFE" stroke-width="1.4"/>
+  <line x1="29" y1="29" x2="29" y2="33" stroke="#60A5FA" stroke-width="1.3"/>
+  <path d="M 29 33.5 Q 36 33.5 36 32" fill="none" stroke="#BFDBFE" stroke-width="1.3"/>
+
+  <text x="54" y="35.5" class="display" font-size="15.5" font-weight="700" fill="#F8FAFC">task-app</text>
+
+  <rect x="412" y="20" width="58" height="22" rx="6" fill="#0A1324" stroke="#243B6B"/>
+  <text x="441" y="34.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#FDE68A">★ 1</text>
+  
+
+  <text x="20" y="64" class="mono" font-size="9.5" font-weight="600" fill="#475569" letter-spacing="1.1">REPO // 01  ·  <tspan fill="#64748B">PUBLIC MODULE</tspan></text>
+
+  <text x="20" y="91" class="display" font-size="13" fill="#94A3B8">A simple Task Management ecosystem built with a focus on Security,</text><text x="20" y="110" class="display" font-size="13" fill="#94A3B8">Scalability, and Developer Experience. This project features a ro…</text>
+
+  <line x1="20" y1="126" x2="470" y2="126" stroke="#162136" stroke-width="1"/>
+
+  <rect x="20" y="138" width="91" height="22" rx="6" fill="#101E3A" stroke="#60A5FA" stroke-opacity="0.4"/>
+  <circle class="pulse" cx="32" cy="149" r="3" fill="#60A5FA"/>
+  <text x="41" y="152.5" class="mono" font-size="9.5" font-weight="700" fill="#BFDBFE">TypeScript</text>
+
+  <text x="129" y="152.5" class="mono" font-size="9.5" fill="#64748B">SYNC · MAR 2026</text>
+
+  <rect x="386" y="138" width="84" height="22" rx="6" fill="#0A1324" stroke="#60A5FA" stroke-opacity="0.5"/>
+  <text x="428" y="152.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#60A5FA">SOURCE ↗</text>
+</svg>
