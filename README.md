@@ -26,7 +26,7 @@
 </div>
 <!--LATEST_POSTS:END-->
 
-<br/>
+<!-- <br/> -->
 
 <div align="center">
 
