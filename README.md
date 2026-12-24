@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/sections/header.svg" width="100%" alt="FlickBox Spatial OS — Pubudu Ishan Wickrama Aarachchi, Software Engineer at LAUGFS Holdings, Founder of FlickBox Technologies">
+<img src="./assets/sections/header.svg" width="100%" alt="ISHAN.OS — Pubudu Ishan Wickrama Aarachchi, Software Engineer at LAUGFS Holdings, Founder of FlickBox Technologies">
 
 <br/>
 
@@ -62,7 +62,7 @@
 
 <br/>
 
-<img src="./assets/footer/banner.svg" width="100%" alt="FlickBox Neural Comms Console — Let's build something extraordinary.">
+<img src="./assets/footer/banner.svg" width="100%" alt="ISHAN.OS Neural Comms Console — Let's build something extraordinary.">
 
 <br/>
 
