@@ -72,7 +72,7 @@
 <a href="https://g.dev/pubuduishandigital"><img src="./assets/footer/icons/googledev.svg" width="48" height="48" alt="Google Developers" /></a>&nbsp;&nbsp;
 <a href="https://x.com/pubuduishanlk"><img src="./assets/footer/icons/x.svg" width="48" height="48" alt="X" /></a>&nbsp;&nbsp;
 <a href="https://facebook.com/pubuduishan.me"><img src="./assets/footer/icons/facebook.svg" width="48" height="48" alt="Facebook" /></a>&nbsp;&nbsp;
-<a href="https://instagram.com/pubuduishandigital"><img src="./assets/footer/icons/instagram.svg" width="48" height="48" alt="Instagram" /></a>
+<a href="https://instagram.com/pubuduishand.me"><img src="./assets/footer/icons/instagram.svg" width="48" height="48" alt="Instagram" /></a>
 
 <img src="./assets/footer/rail.svg" width="100%" alt="" />
 
