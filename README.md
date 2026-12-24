@@ -26,7 +26,7 @@
 </div>
 <!--LATEST_POSTS:END-->
 
-<!-- <br/> -->
+<br/>
 
 <div align="center">
 
@@ -47,7 +47,7 @@
 </div>
 <!--RECENT_REPOS:END-->
 
-<!-- <br/> -->
+<br/>
 
 <div align="center">
 
