@@ -109,9 +109,7 @@
 <a href="https://google.dev/u/pubuduishandigital"><img src="./assets/footer/googledev.svg" width="32.5%" alt="Google Dev" /></a>
 <a href="https://www.upwork.com/freelancers/~01da8c607564a20fc3"><img src="./assets/footer/upwork.svg" width="32.5%" alt="Upwork" /></a>
 <a href="https://www.buymeacoffee.com/pubuduishan"><img src="./assets/footer/bmac-social.svg" width="32.5%" alt="Buy Me a Coffee" /></a>
-
-<br/><br/>
-
+<br/>
 <img src="./assets/footer/bottom-bar.svg" width="100%" alt="FlickBox OS v2.6 — Colombo, Sri Lanka — Pubudu Ishan Wickrama Aarachchi" />
 
 </div>
