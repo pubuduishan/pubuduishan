@@ -75,39 +75,43 @@
 <img src="./assets/footer/h-social.svg" width="32.5%" alt="03 // SOCIAL" />
 <br/>
 <a href="https://linkedin.com/in/pubuduishan"><img src="./assets/footer/linkedin.svg" width="32.5%" alt="LinkedIn" /></a>
-<a href="https://pubuduishan.com"><img src="./assets/footer/portfolio.svg" width="32.5%" alt="Portfolio" /></a>
-<a href="https://facebook.com/pubuduishanw"><img src="./assets/footer/facebook.svg" width="32.5%" alt="Facebook" /></a>
-<br/>
-<a href="https://stackoverflow.com/users/22298697/pubudu-ishan-wickrama-arachchi"><img src="./assets/footer/stackoverflow.svg" width="32.5%" alt="Stack Overflow" /></a>
 <a href="https://flickbox.lk"><img src="./assets/footer/flickbox.svg" width="32.5%" alt="FlickBox Tech" /></a>
+<a href="https://facebook.com/pubuduishan.me"><img src="./assets/footer/facebook.svg" width="32.5%" alt="Facebook" /></a>
+<br/>
+<a href="https://stackoverflow.com/users/22298697/pubudu-ishan-wickrama-arachchi?tab=profile"><img src="./assets/footer/stackoverflow.svg" width="32.5%" alt="Stack Overflow" /></a>
+<a href="mailto:pubuduishan@outlook.com"><img src="./assets/footer/email.svg" width="32.5%" alt="Email" /></a>
 <a href="https://bsky.app/profile/pubuduishan.com"><img src="./assets/footer/bluesky.svg" width="32.5%" alt="Bluesky" /></a>
 <br/>
-<a href="https://leetcode.com/pubuduishan"><img src="./assets/footer/leetcode.svg" width="32.5%" alt="LeetCode" /></a>
-<a href="mailto:pubuduishan2000@gmail.com"><img src="./assets/footer/email.svg" width="32.5%" alt="Email" /></a>
-<a href="https://twitter.com/pubuduishanw"><img src="./assets/footer/x.svg" width="32.5%" alt="X / Twitter" /></a>
-<br/>
-<a href="https://hackerrank.com/pubuduishan"><img src="./assets/footer/hackerrank.svg" width="32.5%" alt="HackerRank" /></a>
+<a href="https://leetcode.com/u/pubuduishan/"><img src="./assets/footer/leetcode.svg" width="32.5%" alt="LeetCode" /></a>
 <a href="https://wa.me/94778830166"><img src="./assets/footer/whatsapp.svg" width="32.5%" alt="WhatsApp" /></a>
-<a href="https://instagram.com/pubuduishanw"><img src="./assets/footer/instagram.svg" width="32.5%" alt="Instagram" /></a>
+<a href="https://x.com/pubuduishanlk"><img src="./assets/footer/x.svg" width="32.5%" alt="X / Twitter" /></a>
+<br/>
+<a href="https://www.hackerrank.com/profile/pubuduishan"><img src="./assets/footer/hackerrank.svg" width="32.5%" alt="HackerRank" /></a>
+<a href="https://t.me/+94778830166"><img src="./assets/footer/telegram.svg" width="32.5%" alt="Telegram" /></a>
+<a href="https://instagram.com/pubuduishandigital"><img src="./assets/footer/instagram.svg" width="32.5%" alt="Instagram" /></a>
 <br/>
 <a href="https://kaggle.com/pubuduishan"><img src="./assets/footer/kaggle.svg" width="32.5%" alt="Kaggle" /></a>
-<a href="https://t.me/+94778830166"><img src="./assets/footer/telegram.svg" width="32.5%" alt="Telegram" /></a>
-<a href="https://threads.com/pubuduishanw"><img src="./assets/footer/threads.svg" width="32.5%" alt="Threads" /></a>
-<br/>
-<a href="https://pubuduishan.medium.com"><img src="./assets/footer/medium.svg" width="32.5%" alt="Medium" /></a>
 <a href="https://m.me/pubuduishandigital"><img src="./assets/footer/messenger.svg" width="32.5%" alt="Messenger" /></a>
+<a href="https://threads.com/pubuduishandigital"><img src="./assets/footer/threads.svg" width="32.5%" alt="Threads" /></a>
+<br/>
+<a href="https://pubuduishan.medium.com/"><img src="./assets/footer/medium.svg" width="32.5%" alt="Medium" /></a>
+<a href="https://discord.com/users/1266951258472976425"><img src="./assets/footer/discord.svg" width="32.5%" alt="Discord" /></a>
 <a href="https://www.youtube.com/@pubuduishandigital"><img src="./assets/footer/youtube.svg" width="32.5%" alt="YouTube" /></a>
 <br/>
 <a href="https://dev.to/pubuduishan"><img src="./assets/footer/devto.svg" width="32.5%" alt="Dev.to" /></a>
-<a href="https://discord.gg/pubuduishandigital"><img src="./assets/footer/discord.svg" width="32.5%" alt="Discord" /></a>
+<a href="https://www.fiverr.com/pubuduishandev"><img src="./assets/footer/fiverr.svg" width="32.5%" alt="Fiverr" /></a>
 <a href="https://www.reddit.com/user/pubuduishandigital/"><img src="./assets/footer/reddit.svg" width="32.5%" alt="Reddit" /></a>
 <br/>
-<a href="https://app.daily.dev/pubuduishan"><img src="./assets/footer/dailydev.svg" width="32.5%" alt="daily.dev" /></a>
-<a href="https://www.fiverr.com/pubuduishandev"><img src="./assets/footer/fiverr.svg" width="32.5%" alt="Fiverr" /></a>
+<a href="https://daily.dev/pubuduishan"><img src="./assets/footer/dailydev.svg" width="32.5%" alt="daily.dev" /></a>
+<a href="https://www.upwork.com/freelancers/~01da8c607564a20fc3"><img src="./assets/footer/upwork.svg" width="32.5%" alt="Upwork" /></a>
 <a href="https://www.tiktok.com/@pubuduishandigital"><img src="./assets/footer/tiktok.svg" width="32.5%" alt="TikTok" /></a>
 <br/>
-<a href="https://google.dev/u/pubuduishandigital"><img src="./assets/footer/googledev.svg" width="32.5%" alt="Google Dev" /></a>
-<a href="https://www.upwork.com/freelancers/~01da8c607564a20fc3"><img src="./assets/footer/upwork.svg" width="32.5%" alt="Upwork" /></a>
+<a href="https://g.dev/pubuduishandigital"><img src="./assets/footer/googledev.svg" width="32.5%" alt="Google Dev" /></a>
+<a href="https://www.freelancer.com/u/Pubuduishan"><img src="./assets/footer/freelancer.svg" width="32.5%" alt="Freelancer" /></a>
+<a href="https://www.pinterest.com/pubuduishandigital"><img src="./assets/footer/pinterest.svg" width="32.5%" alt="Pinterest" /></a>
+<br/>
+<a href="https://pubuduishan.com"><img src="./assets/footer/portfolio.svg" width="32.5%" alt="Portfolio" /></a>
+<a href="https://pph.me/pubuduishan"><img src="./assets/footer/peopleperhour.svg" width="32.5%" alt="PeoplePerHour" /></a>
 <a href="https://www.buymeacoffee.com/pubuduishan"><img src="./assets/footer/bmac-social.svg" width="32.5%" alt="Buy Me a Coffee" /></a>
 <br/>
 <img src="./assets/footer/bottom-bar.svg" width="100%" alt="FlickBox OS v2.6 — Colombo, Sri Lanka — Pubudu Ishan Wickrama Aarachchi" />
