@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 18" width="1000" height="18" role="presentation" aria-hidden="true">
+  <defs>
+    <linearGradient id="fr-base" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#1E293B" stop-opacity="0.95"/>
+      <stop offset="75%" stop-color="#1E293B" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fr-beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00F0FF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="fr-clip"><rect x="40" y="7" width="920" height="4"/></clipPath>
+  </defs>
+  <style>
+    .fr-move { animation: frGlide 5.5s linear infinite; }
+    @keyframes frGlide { 0% { transform: translateX(-200px); } 100% { transform: translateX(1000px); } }
+    @media (prefers-reduced-motion: reduce) { .fr-move { animation: none !important; } }
+  </style>
+  <rect x="40" y="8.5" width="920" height="1" fill="url(#fr-base)"/>
+  <g clip-path="url(#fr-clip)">
+    <rect class="fr-move" x="40" y="8" width="180" height="2" rx="1" fill="url(#fr-beam)"/>
+  </g>
+</svg>

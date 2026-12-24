@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52" width="52" height="52" role="img" aria-label="X">
+  <defs>
+    <radialGradient id="cb-tw-bg" cx="35%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#1D1038"/>
+      <stop offset="100%" stop-color="#050811"/>
+    </radialGradient>
+    <linearGradient id="cb-tw-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#1E293B" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0.4"/>
+    </linearGradient>
+  </defs>
+  <!-- Sculpted Circular Glass Disc -->
+  <circle cx="26" cy="26" r="24" fill="url(#cb-tw-bg)" stroke="url(#cb-tw-rim)" stroke-width="1.35"/>
+  <!-- Subtle Top Specular Arc -->
+  <path d="M 12 14 A 19 19 0 0 1 40 14" fill="none" stroke="#C084FC" stroke-width="1" stroke-opacity="0.4" stroke-linecap="round"/>
+  <g transform="translate(17, 17) scale(0.75)"><path fill="#E9D5FF" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></g>
+</svg>

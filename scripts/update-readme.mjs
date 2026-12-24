@@ -7,7 +7,9 @@ const REPO_LIMIT = Number(process.env.REPO_LIMIT || 6);
 const POST_LIMIT = Number(process.env.POST_LIMIT || 4);
 const TOKEN = process.env.GITHUB_TOKEN;
 const README = "README.md";
-const ASSETS_DIR = "assets";
+const GENERATED_DIR = path.join("assets", "generated");
+const REPOS_DIR = path.join(GENERATED_DIR, "repos");
+const MEDIUM_DIR = path.join(GENERATED_DIR, "medium");
 
 const baseHeaders = {
   Accept: "application/json",
@@ -774,14 +776,14 @@ function buildRepoCardSvg(repo, index) {
 }
 
 async function generateRepoCards(repos) {
-  await mkdir(ASSETS_DIR, { recursive: true });
+  await mkdir(REPOS_DIR, { recursive: true });
   const cards = [];
 
   for (let i = 0; i < repos.length; i++) {
     const repo = repos[i];
     const svg = buildRepoCardSvg(repo, i);
     const fileName = `repo-${i + 1}.svg`;
-    await writeFile(path.join(ASSETS_DIR, fileName), svg, "utf8");
+    await writeFile(path.join(REPOS_DIR, fileName), svg, "utf8");
     cards.push({ repo, fileName });
   }
 
@@ -797,7 +799,7 @@ function buildRepoCardGrid(cards) {
     const line = pair
       .map(
         ({ repo, fileName }) =>
-          `<a href="${repo.html_url}"><img src="./assets/${fileName}" width="49%" alt="${escapeXml(repo.name)}" /></a>`
+          `<a href="${repo.html_url}"><img src="./assets/generated/repos/${fileName}" width="49%" alt="${escapeXml(repo.name)}" /></a>`
       )
       .join("\n  ");
     rows.push(`  ${line}`);
@@ -985,7 +987,7 @@ function buildMediumCardSvg(post, index, dataUri) {
 }
 
 async function generateMediumCards(posts) {
-  await mkdir(ASSETS_DIR, { recursive: true });
+  await mkdir(MEDIUM_DIR, { recursive: true });
   const cards = [];
 
   for (let i = 0; i < posts.length; i++) {
@@ -993,7 +995,7 @@ async function generateMediumCards(posts) {
     const dataUri = await fetchImageDataUri(post.thumbnail);
     const svg = buildMediumCardSvg(post, i, dataUri);
     const fileName = `medium-${i + 1}.svg`;
-    await writeFile(path.join(ASSETS_DIR, fileName), svg, "utf8");
+    await writeFile(path.join(MEDIUM_DIR, fileName), svg, "utf8");
     cards.push({ post, fileName });
   }
 
@@ -1009,7 +1011,7 @@ function buildPostCardGrid(cards) {
     const line = pair
       .map(
         ({ post, fileName }) =>
-          `<a href="${post.url}"><img src="./assets/${fileName}" width="49%" alt="${escapeXml(post.title)}" /></a>`
+          `<a href="${post.url}"><img src="./assets/generated/medium/${fileName}" width="49%" alt="${escapeXml(post.title)}" /></a>`
       )
       .join("\n  ");
     rows.push(`  ${line}`);
@@ -1021,7 +1023,7 @@ function buildPostCardGrid(cards) {
 // ---------- main ----------
 
 async function main() {
-  await mkdir(ASSETS_DIR, { recursive: true });
+  await mkdir(GENERATED_DIR, { recursive: true });
   const original = await readFile(README, "utf8");
   let next = original;
 
@@ -1039,7 +1041,7 @@ async function main() {
     contrib,
     langs,
   });
-  await writeFile(path.join(ASSETS_DIR, "telemetry-dashboard.svg"), telemetrySvg, "utf8");
+  await writeFile(path.join(GENERATED_DIR, "telemetry-dashboard.svg"), telemetrySvg, "utf8");
 
   // 3. Generate recent repo cards
   const recentRepos = allRepos

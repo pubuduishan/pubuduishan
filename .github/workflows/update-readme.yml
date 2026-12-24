@@ -30,10 +30,10 @@ jobs:
 
       - name: Commit changes
         run: |
-          if [ -n "$(git status --porcelain README.md assets/)" ]; then
+          if [ -n "$(git status --porcelain README.md assets/generated/)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add README.md assets/telemetry-dashboard.svg assets/medium-*.svg assets/repo-*.svg
+            git add README.md assets/generated/
             git commit -m "chore: sync telemetry dashboard, Medium cards, and repo cards"
             git push
           else
